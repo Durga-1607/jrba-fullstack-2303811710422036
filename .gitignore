@@ -1,0 +1,17 @@
+# Python virtual environment
+.venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment and secret files
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
